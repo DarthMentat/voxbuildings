@@ -1,0 +1,50 @@
+# Downloaded GIS, LiDAR, and 3D scan caches (re-downloadable by pipeline scripts)
+cache/
+*.laz
+*.las
+*.tif
+*.tiff
+*.npz
+*.ply
+*.splat
+*.dem
+
+# Generated voxel assets, catalogs, QA reports, and renders (regenerable via voxbuildings CLI)
+output/
+*.bld
+*.vox
+*.vox.json
+
+# Generated infographic outputs (regenerable via tools/build_infographic.py)
+docs/pipeline_infographic.html
+docs/pipeline_infographic.png
+docs/pipeline_infographic.pdf
+docs/_raw_capture.png
+docs/_pdf_tmp.html
+
+# Compiled C++ validator binary (built from tools/validate_voxworld.cpp)
+tools/validate_voxworld
+*.o
+*.a
+*.so
+
+# Python / virtualenvs / test caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

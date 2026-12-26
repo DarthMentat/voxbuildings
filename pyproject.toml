@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voxbuildings"
+version = "0.1.0"
+description = "Real-world GIS, airborne LiDAR, 3D Gaussian Splat, and procedural pixel-art voxel building pipeline (.vox, .glb, and VoxWorld .bld)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "shapely>=2.0",
+    "rasterio>=1.3",
+    "pillow>=10.0",
+    "laspy[lazrs]>=2.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/DarthMentat/voxbuildings"
+Repository = "https://github.com/DarthMentat/voxbuildings"
+Issues = "https://github.com/DarthMentat/voxbuildings/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+voxbuildings = "voxbuildings.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["voxbuildings*"]
